@@ -15,7 +15,7 @@ const BestsellerCollections = () => {
       name: 'Royal Thushi Set',
       price: '₹1',
       originalPrice: '₹55000',
-      image: '/hero1.jpg',
+      image: '/thushi1.jpg',
       rating: 4.8,
       reviews: 124,
       category: 'Traditional',
@@ -23,58 +23,58 @@ const BestsellerCollections = () => {
     },
     {
       id: 2,
-      name: 'Maharani Necklace',
-      price: '₹85000',
+      name: 'Earrings',
+      price: '₹1',
       originalPrice: '₹95000',
       image: '/earring2.jpg',
       rating: 4.9,
       reviews: 89,
       category: 'Premium',
-      description: 'Royal necklace inspired by Maharashtrian queens, featuring intricate designs and premium gold work.'
+      description: 'Royal Moti Earrings inspired by Maharashtrian queens, featuring intricate designs and premium work.'
     },
     {
       id: 3,
       name: 'Heritage Bangles',
-      price: '₹32000',
+      price: '₹1',
       originalPrice: '₹38000',
-      image: 'https://images.pexels.com/photos/2735981/pexels-photo-2735981.jpeg?auto=compress&cs=tinysrgb&w=800',
+      image: '/bangle1.png',
       rating: 4.7,
       reviews: 67,
       category: 'Bridal',
-      description: 'Traditional gold bangles with heritage motifs, a symbol of prosperity and marital bliss.'
+      description: 'Traditional gold Polish bangles with heritage motifs, a symbol of prosperity and marital bliss.'
     },
     {
       id: 4,
-      name: 'Temple Earrings',
-      price: '₹18000',
+      name: 'Mangalsutra',
+      price: '₹1',
       originalPrice: '₹22000',
-      image: 'https://images.pexels.com/photos/1454166/pexels-photo-1454166.jpeg?auto=compress&cs=tinysrgb&w=800',
+      image: '/mangalsutra1.png',
       rating: 4.6,
       reviews: 156,
       category: 'Traditional',
-      description: 'Sacred temple-inspired earrings featuring divine motifs and traditional craftsmanship.'
+      description: 'Sacred temple-inspired Mangalsutra featuring divine motifs and traditional craftsmanship.'
     },
     {
       id: 5,
-      name: 'Kundan Maang Tikka',
-      price: '₹28000',
+      name: 'Traditional Nath',
+      price: '₹1',
       originalPrice: '₹32000',
-      image: 'https://images.pexels.com/photos/2735981/pexels-photo-2735981.jpeg?auto=compress&cs=tinysrgb&w=800',
+      image: '/nath.jfif',
       rating: 4.8,
       reviews: 93,
       category: 'Bridal',
-      description: 'Elegant Kundan Maang Tikka with precious stones, perfect for bridal occasions and festivals.'
+      description: 'Elegant Nath with precious Moti, perfect for bridal occasions and festivals.'
     },
     {
       id: 6,
-      name: 'Antique Waist Chain',
-      price: '₹35000',
+      name: 'Oxide Nath Mangalsutra',
+      price: '₹1',
       originalPrice: '₹42000',
-      image: 'https://images.pexels.com/photos/1721558/pexels-photo-1721558.jpeg?auto=compress&cs=tinysrgb&w=800',
+      image: '/mangalsutra2.jpg',
       rating: 4.7,
       reviews: 78,
       category: 'Heritage',
-      description: 'Antique-style waist chain with traditional patterns, showcasing the rich heritage of Maharashtrian jewelry.'
+      description: 'Antique-style Mangalsutra with traditional patterns, showcasing the rich heritage of Maharashtrian jewelry.'
     }
   ];
 

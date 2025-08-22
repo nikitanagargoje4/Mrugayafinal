@@ -42,7 +42,7 @@ const CulturalHighlights = () => {
           <div>
             <div className="mb-8">
               <span className="inline-block px-4 py-2 bg-amber-500 text-black rounded-full text-sm font-bold mb-4">
-                Traditional Excellence Since 1892
+                Traditional Excellence Since 2002
               </span>
               <h2 className="text-4xl lg:text-5xl font-serif font-bold text-white mb-6 leading-tight">
                 Thushi & 
@@ -51,7 +51,7 @@ const CulturalHighlights = () => {
                 </span>
               </h2>
               <p className="text-xl text-amber-100 mb-8 leading-relaxed">
-                Immerse yourself in the rich cultural heritage of Maharashtra with our authentic Thushi collections 
+                Immerse yourself in the rich cultural heritage of Maharashtra with our authentic Jewellary collections 
                 and traditional ornaments that have adorned generations of royal families.
               </p>
             </div>
@@ -123,11 +123,11 @@ const CulturalHighlights = () => {
         {/* Trust Indicators */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div>
-            <div className="text-3xl font-bold text-amber-400 mb-2">130+</div>
+            <div className="text-3xl font-bold text-amber-400 mb-2">25+</div>
             <div className="text-amber-100 font-medium">Years of Heritage</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-amber-400 mb-2">50,000+</div>
+            <div className="text-3xl font-bold text-amber-400 mb-2">5000+</div>
             <div className="text-amber-100 font-medium">Happy Customers</div>
           </div>
           <div>
@@ -136,7 +136,7 @@ const CulturalHighlights = () => {
           </div>
           <div>
             <div className="text-3xl font-bold text-amber-400 mb-2">99.9%</div>
-            <div className="text-amber-100 font-medium">Gold Purity</div>
+            <div className="text-amber-100 font-medium">Trust Purity</div>
           </div>
         </div>
       </div>
